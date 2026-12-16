@@ -45,7 +45,7 @@ describe("index.html structural & domain contracts", () => {
 
     const captionMatch = indexHtml.match(/<figcaption class="portrait-caption[\s\S]*?<\/figcaption>/);
     assert.ok(captionMatch, "Portrait figcaption must exist");
-    assert.match(captionMatch[0], /HERMES HESGRID &middot; @hermes-hesgrid/);
+    assert.match(captionMatch[0], /HERMES HESGRID &middot; <a[^>]*href="https:\/\/github\.com\/hermes-hesgrid\/hermes-hesgrid"[^>]*>@hermes-hesgrid<\/a>/);
     assert.match(captionMatch[0], /COLLABORATION &middot; HESPERIS GRID/);
     assert.doesNotMatch(captionMatch[0], /\bSUT\b/);
   });
