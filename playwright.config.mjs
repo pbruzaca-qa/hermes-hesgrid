@@ -11,7 +11,8 @@ export default defineConfig({
   workers: process.env.CI ? 2 : undefined,
   reporter: [
     ["list"],
-    ["html", { open: "never", outputFolder: "playwright-report" }]
+    ["html", { open: "never", outputFolder: "playwright-report" }],
+    ["json", { outputFile: "reports/e2e-results.json" }]
   ],
   use: {
     baseURL: BASE_URL,

@@ -15,5 +15,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Run unit & contract tests
-        run: npm run test:unit
+      - name: Run dependency audit
+        run: npm audit --audit-level=high
+      - name: Run unit & contract tests and publish summary
+        run: node .github/scripts/summarize-unit.mjs
+      - name: Upload unit summary artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: unit-test-reports
+          path: reports/unit-summary.json
+          retention-days: 14

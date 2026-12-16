@@ -23,7 +23,7 @@ Official institutional showcase for **Hermes Hesgrid** ([`@hermes-hesgrid`](http
 
 | Suite | Tooling | Coverage | Workflow & Artifact |
 | :--- | :--- | :--- | :--- |
-| **Static, Unit & Contracts** | `node:test`, `node:vm`, binary/CSS/edge assertions | 4 files / 17 tests: HTML persona & anti-hallucination contracts, `og-image.png` (`1200×630`) & JPEG bounds, `vercel.json` CSP/HSTS & BOM-free `robots.txt`, `main.js` accordion DOM | `.github/workflows/unit-and-contract.yml` |
+| **Static, Unit & Contracts** | `node:test`, `node:vm`, binary/CSS/edge assertions | 4 files / 17 tests: HTML persona & anti-hallucination contracts, `og-image.png` (`1200×630`) & JPEG bounds, `vercel.json` CSP/HSTS & BOM-free `robots.txt`, `main.js` accordion DOM | `.github/workflows/unit-and-contract.yml` (`unit-test-reports`) |
 | **Browser E2E & WCAG AA** | Playwright (Desktop + Mobile Chromium) + `@axe-core/playwright` | 4 specs / 20 runs: `100vh` hero, `4:5` portrait metrics, keyboard + click `AUD-01`–`AUD-05` accordion, `404` routing, zero console/overflow errors, 0 WCAG 2.1 AA violations | `.github/workflows/e2e-suite.yml` (`playwright-e2e-reports`) |
 | **HTTP Smoke & Edge Load** | Grafana k6 | `smoke.js` (`26/26` live edge checks, `p(95) = 281.44ms`, HTTP 200/404 & CSP/HSTS/XFO/nosniff headers) + `load.js` (`2,360/2,360` checks, 590 iterations, 15 peak VUs, `p(95) = 22.78ms`, `0.00%` error SLA) | `.github/workflows/performance-suite.yml` (`k6-performance-reports`) |
 

@@ -23,7 +23,7 @@ Vitrine institucional oficial do **Hermes Hesgrid** ([`@hermes-hesgrid`](https:/
 
 | Suíte | Ferramentas | Cobertura | Workflow & Artefato |
 | :--- | :--- | :--- | :--- |
-| **Estática, Unidade & Contratos** | `node:test`, `node:vm`, asserções binárias/CSS/edge | 4 arquivos / 17 testes: contratos HTML de persona e anti-alucinação, `og-image.png` (`1200×630`) e JPEGs, CSP/HSTS em `vercel.json` e `robots.txt` sem BOM, DOM do acordeão em `main.js` | `.github/workflows/unit-and-contract.yml` |
+| **Estática, Unidade & Contratos** | `node:test`, `node:vm`, asserções binárias/CSS/edge | 4 arquivos / 17 testes: contratos HTML de persona e anti-alucinação, `og-image.png` (`1200×630`) e JPEGs, CSP/HSTS em `vercel.json` e `robots.txt` sem BOM, DOM do acordeão em `main.js` | `.github/workflows/unit-and-contract.yml` (`unit-test-reports`) |
 | **Browser E2E & WCAG AA** | Playwright (Desktop + Mobile Chromium) + `@axe-core/playwright` | 4 specs / 20 execuções: Hero `100vh`, métricas do retrato `4:5`, teclado + clique em `AUD-01`–`AUD-05`, rota `404`, zero erros de console/overflow, 0 violações WCAG 2.1 AA | `.github/workflows/e2e-suite.yml` (`playwright-e2e-reports`) |
 | **HTTP Smoke & Carga de Borda** | Grafana k6 | `smoke.js` (`26/26` checks ao vivo na borda, `p(95) = 281.44ms`, HTTP 200/404 e headers CSP/HSTS/XFO/nosniff) + `load.js` (`2.360/2.360` checks, 590 iterações, 15 VUs de pico, `p(95) = 22.78ms`, `0.00%` de falhas) | `.github/workflows/performance-suite.yml` (`k6-performance-reports`) |
 

@@ -22,10 +22,15 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: Run Playwright E2E + Axe WCAG AA suite
         run: npm run test:e2e
-      - name: Upload Playwright report
+      - name: Publish E2E step summary
+        if: always()
+        run: node .github/scripts/summarize-e2e.mjs
+      - name: Upload Playwright report & summary
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: playwright-e2e-reports
-          path: playwright-report/
+          path: |
+            playwright-report/
+            reports/e2e-results.json
           retention-days: 14
