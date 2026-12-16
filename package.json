@@ -1,0 +1,20 @@
+{
+  "name": "hermes-hesgrid-showcase",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static institutional showcase and automated QA suites for Hermes Hesgrid",
+  "scripts": {
+    "serve": "node tests/helpers/static-server.mjs",
+    "test:unit": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "test:k6:smoke": "k6 run tests/k6/smoke.js",
+    "test:k6:load": "k6 run tests/k6/load.js",
+    "test:all": "npm run test:unit && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.10.2",
+    "@playwright/test": "^1.52.0"
+  }
+}

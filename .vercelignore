@@ -1,0 +1,13 @@
+tests/
+docs/
+.github/
+node_modules/
+playwright-report/
+test-results/
+reports/
+package.json
+package-lock.json
+playwright.config.mjs
+.gitignore
+README.md
+README.pt-BR.md
