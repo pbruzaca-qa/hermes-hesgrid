@@ -12,6 +12,17 @@ Vitrine institucional oficial do **Hermes Hesgrid** ([`@hermes-hesgrid`](https:/
 
 **Site em Produção:** https://hermes-hesgrid.vercel.app
 
+---
+
+<details>
+  <summary>Prévia — Trailer de 30s (em inglês)</summary>
+
+https://github.com/user-attachments/assets/645eb65d-5aeb-4e40-b537-11de9cac9ce0
+
+</details>
+
+---
+
 ## Destaques
 
 - **UI Editorial Quiet Precision:** Paleta Midnight Navy (`#101C2B`), Warm Ivory (`#F2EFE7`), Graphite (`#252B31`) e Muted Bronze (`#B49A72`), retratos `4:5` não circulares, largura máxima de `65ch` e transições `0.4s ease`.
