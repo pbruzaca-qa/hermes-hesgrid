@@ -12,6 +12,17 @@ Official institutional showcase for **Hermes Hesgrid** ([`@hermes-hesgrid`](http
 
 **Live Production Site:** https://hermes-hesgrid.vercel.app
 
+---
+
+<details>
+<summary>Preview — 30s Trailer</summary>
+  
+https://github.com/user-attachments/assets/973237e6-c929-42d2-bd80-a341647db70f
+
+</details>
+
+---
+
 ## Highlights
 
 - **Quiet Precision Editorial UI:** Midnight Navy (`#101C2B`), Warm Ivory (`#F2EFE7`), Graphite (`#252B31`), and Muted Bronze (`#B49A72`) palette with `4:5` non-circular portraits, `65ch` prose cap, and `0.4s ease` transitions.
